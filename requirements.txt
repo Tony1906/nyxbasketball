@@ -1,0 +1,9 @@
+flask  
+  flask-login  
+  flask-sqlalchemy  
+  face_recognition  
+  opencv-python  
+  pandas  
+  gspread  
+  oauth2client  
+  gunicorn
